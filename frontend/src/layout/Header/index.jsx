@@ -11,7 +11,7 @@ const Header = () => {
 
   <nav class="nav-links">
     <a href="#" class="nav-item active">Dashboard</a>
-    <a href="#" class="nav-item">History</a>
+    {/* <a href="#" class="nav-item">History</a> */}
     {/* <a href="#" class="nav-item">API</a> */}
   </nav>
 

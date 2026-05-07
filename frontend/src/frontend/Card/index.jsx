@@ -43,7 +43,7 @@ export const CardSection = () => {
     <div className='card-wrapper'>
       <main className="main-container">
 
-        {/* INPUT CARD */}
+        
         <section className="glass-card main-card">
           <h2 className="card-title mb-4">
             ENTER MESSAGE FOR SPAM ANALYSIS
@@ -77,7 +77,7 @@ export const CardSection = () => {
         {/* RESULT CARD */}
         <section className="glass-card result-card">
 
-          <div className="stats-container">
+          {/* <div className="stats-container">
             <div className="stat-item">
               <span className="stat-label">SPAM</span>
               <h3 className="stat-value spam-text">
@@ -91,7 +91,7 @@ export const CardSection = () => {
                 {hamPercent}%
               </h3>
             </div>
-          </div>
+          </div> */}
 
           <div className="result-details">
             <span className="detail-label">AI Analysis Result</span>
